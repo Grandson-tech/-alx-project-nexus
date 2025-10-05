@@ -4,6 +4,14 @@
 
 Welcome to **ALX Project Nexus** - a comprehensive documentation hub showcasing major learnings from the ProDev Frontend Engineering program. This repository serves as a knowledge base that consolidates frontend engineering concepts, tools, and best practices acquired throughout the program.
 
+## 🧩 Overview of the ProDev Backend Engineering Program
+
+The ProDev Backend Engineering program complements the frontend track by focusing on building reliable, scalable server-side systems and APIs that power real-world applications.
+
+- Focus Areas: API design (REST/GraphQL), authentication/authorization, databases (SQL/NoSQL), caching, messaging/queues, testing, observability, and deployment.
+- Core Skills: Designing robust endpoints, modeling data, enforcing security best practices, and enabling integrations for frontend/mobile clients.
+- Collaboration: Backend services expose well-documented endpoints that frontend and mobile apps consume during Project Nexus.
+
 ## 🎯 Project Objective
 
 This project aims to:
@@ -22,6 +30,11 @@ This project aims to:
 ## 📚 Major Learnings
 
 ### Key Technologies Covered
+
+#### 0. **Platforms**
+- **Mobile Applications**: React Native with Expo for cross‑platform iOS/Android.
+- **Web Applications**: Next.js for SSR/SSG, routing, and performance.
+- **Progressive Web Apps (PWA)**: Installable, offline-capable web experiences.
 
 #### 1. **Next.js**
 - **Server-Side Rendering (SSR)** and **Static Site Generation (SSG)**
